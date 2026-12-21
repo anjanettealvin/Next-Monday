@@ -1,6 +1,29 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+  <!--
+  PROJECT FIX NOTES — Next Monday
+
+  Fighting Claude (gameplay and visuals):
+  - Wolf encounters were appearing too often: the random-event check and event
+    weights below control how often events occur and make wolf attacks less common.
+  - Falling logs were hard to recognize: the fallen-tree event now displays the
+    log before the fall animation, alongside dialogue explaining the hazard.
+  - Energy reaching 0 now has a consequence: the day loop displays a message and
+    automatically makes the player rest to recover energy.
+  - Wolves now use the complete wolf image asset instead of the old yellow-dot
+    placeholder appearance.
+  - The log fall animation is restarted whenever the log appears, so it can play
+    again on later encounters.
+
+  Fighting GitHub and VS Code (development workflow):
+  - The terminal's starting directory was corrected by navigating to the D: drive
+    and the project folder before running Git commands.
+  - The repository URL was located from the GitHub repository page; the repository
+    was recreated once when the original setup became confusing.
+  - GitHub Pages was enabled to publish the website at a public web URL.
+  These last three are workflow fixes, not changes to the game's JavaScript.
+-->
 <meta charset="utf-8">
 <title>Next Monday</title>
 <meta name="claude:search" content="A visual novel survival game. You insult a toad in the park and are cursed to survive seven days in an enchanted forest, managing hunger, trauma, pain and energy, then escape on Monday. Illustrated with painted SVG forest scenes. Similar to a text adventure or Oregon Trail style survival story.">
